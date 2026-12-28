@@ -2,7 +2,7 @@
 layout: single
 classes: wide
 permalink: /about/
-title: "DeRaad Lab - beginning December 2026"
+title: "DeRaad Lab at AMNH"
 
 gallery2:
   - url: /assets/images/me4.jpg
@@ -20,7 +20,7 @@ gallery2:
 ---
 
 
-I am an Assistant Curator of Ornithology at the [American Museum of Natural History](https://www.amnh.org), as well as an Assistant Professor in the [Richard Gilder Graduate School](https://www.amnh.org/research/richard-gilder-graduate-school). Our lab uses a combination of museum specimens and active field studies to investigate major outstanding questions at the intersection of systematics, evolution, and conservation. Lab members can expect to receive intensive training in all areas of modern evolutionary biology, spanning fieldwork, wet-lab techniques, bioinformatics, and scientific writing. If you are interested in joining the lab and think that our research interests are aligned, please [reach out](https://devonderaad.github.io/contact/) so that we can speak about potential opportunities!
+I am an Assistant Curator of Ornithology at the [American Museum of Natural History](https://www.amnh.org) and an Assistant Professor in the [Richard Gilder Graduate School](https://www.amnh.org/research/richard-gilder-graduate-school). Our lab uses a combination of museum specimens and active field studies to investigate major outstanding questions at the intersection of systematics, evolution, and conservation. Lab members can expect to receive intensive training in all areas of modern evolutionary biology, spanning fieldwork, wet-lab techniques, bioinformatics, and scientific writing. If you are interested in joining the lab and think that our research interests are aligned, please [reach out](https://devonderaad.github.io/contact/) so that we can speak about potential opportunities!
 
 ![image](/assets/images/AMNH.jpg)
 
