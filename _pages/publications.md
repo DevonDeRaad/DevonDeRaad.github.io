@@ -8,24 +8,26 @@ All publications available via [Google Scholar](https://scholar.google.com/citat
 
 
 ### In Review
-
+**DA DeRaad**, ME Schedl, AK Pizarro, JE McCormack, RCK Bowie, C Cicero, AT Peterson, & SM Aguillon (2027). The contrasting evolutionary forces of isolation and introgression shape the evolutionary history of the enigmatic subspecies *Aphelocoma californica cana*. https://www.biorxiv.org/content/biorxiv/early/2026/12/02/2026.12.01.770492.full.pdf
 
 ### Published
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;33\. N Woodman, **DA DeRaad**, JP Colella, BJ Wiens, P Muñoz, RM Timm (2026). Morphological differentiation without genetic divergence in the Florida Least Shrew, *Cryptotis floridanus*. *Journal of Mammalogy*. gyag040.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34\. HL Mays Jr, BD McKay, I Nishiumi, CT Yao, FS Zou, M Boyd, **DA DeRaad**, RS Lin, K Kawakami, CH Kim, L Kubatko, & RG Moyle (2027). The not-so-great speciator: Systematics and species limits in a rapid radiation, the Asiatic white-eye complex (*Zosterops* spp.). *Ecology and Evolution*. In production.
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32\. BR Ramirez, **DA DeRaad**, AE Muhlheim, P Latas, B Durham, N Buxton, MJ Mutchler, EJ Kirsch, WLE Tsai, AK Pizarro, & JE McCormack (2026). Unlocking the Past to Protect the Future: Forensic DNA and Historical Specimens Reveal the Origins of Smuggled Yellow‐Headed Parrots. *Evolutionary Applications*. 19 (6), e70282.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;33\. N Woodman, **DA DeRaad**, JP Colella, BJ Wiens, P Muñoz, & RM Timm (2026). Morphological differentiation without genetic divergence in the Florida Least Shrew, *Cryptotis floridanus*. *Journal of Mammalogy*. 107(4), 832-847.  
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;31\. AN Files, **DA DeRaad**, BJ Wiens, EN Ostrow, LH DeCicco, & RG Moyle (2026). From Pleistocene islands to the Mid-Sierra Filter Zone: Phylogeography and hybridization in a Philippine-endemic avian genus (*Sterrhoptilus*). *Ornithology*. Accepted.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32\. BR Ramirez, **DA DeRaad**, AE Muhlheim, P Latas, B Durham, N Buxton, MJ Mutchler, EJ Kirsch, WLE Tsai, AK Pizarro, & JE McCormack (2026). Unlocking the Past to Protect the Future: Forensic DNA and Historical Specimens Reveal the Origins of Smuggled Yellow‐Headed Parrots. *Evolutionary Applications*. 19(6), 1-10.  
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30\. **DeRaad DA**, DeCicco LH, Ostrow EN, Chan KO, Hosner PA, & Moyle RG (2025). Rapid divergence with gene flow creates intractable nodes in the tree of life: An empirical demonstration in the Buzzing Flowerpecker (*Dicaeum hypoleucum*). *Evolutionary Journal of the Linnean Society*. 4(1) kzaf021.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;31\. AN Files, **DA DeRaad**, BJ Wiens, EN Ostrow, LH DeCicco, & RG Moyle (2026). From Pleistocene islands to the Mid-Sierra Filter Zone: Phylogeography and hybridization in a Philippine-endemic avian genus (*Sterrhoptilus*). *Ornithology*. 143(4), 1-12.
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;29\. Kroodsma DE, **DeRaad DA**, Byers BE, Winslow DE, and Barker FK (2025). Genetic analysis of Marsh Wrens across a broad transition zone in southern Saskatchewan reveals deep divergence and little hybridization between two cultural phenotypes. *Ornithology*. 143(1) 1-15.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30\. Kroodsma DE, **DeRaad DA**, Byers BE, Winslow DE, & Barker FK (2026). Genetic analysis of Marsh Wrens across a broad transition zone in southern Saskatchewan reveals deep divergence and little hybridization between two cultural phenotypes. *Ornithology*. 143(1), 1-15. 
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;28\. Edwards SV, Fang B, Khost D, Kolyfetis GE, Cheek RG, **DeRaad DA**, Chen N, Fitzpatrick JW, McCormack JE, Funk WC, Ghalambor CK, Garrison E, Guarracino A, Li H, & Sackton TB (2025). Comparative population pangenomes reveal unexpected complexity and fitness effects of structural variants. *Science*. 390(6778) eadw1931.   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;29\. **DeRaad DA**, DeCicco LH, Ostrow EN, Chan KO, Hosner PA, & Moyle RG (2025). Rapid divergence with gene flow creates intractable nodes in the tree of life: An empirical demonstration in the Buzzing Flowerpecker (*Dicaeum hypoleucum*). *Evolutionary Journal of the Linnean Society*. 4(1), 1-15.
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;27\. **DeRaad DA**, Alderson JD, Geiman CO, DeCicco LH, Moyle RG, Spellman GM, & Aguillon SM (2025). Strong selection maintains a narrow, stable tension zone between grosbeak species in the Great Plains. *Evolution*. 79(11) 2563-2574.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;28\. Edwards SV, Fang B, Khost D, Kolyfetis GE, Cheek RG, **DeRaad DA**, Chen N, Fitzpatrick JW, McCormack JE, Funk WC, Ghalambor CK, Garrison E, Guarracino A, Li H, & Sackton TB (2025). Comparative population pangenomes reveal unexpected complexity and fitness effects of structural variants. *Science*. 390(6778), 1-17.   
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;26\. Gompert Z, **DeRaad DA**, & Buerkle CA (2024). A next generation of hierarchical Bayesian analyses of hybrid zones enables direct quantification of variation in introgression in R. *Ecology and Evolution*, 14(11) e70548.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;27\. **DeRaad DA**, Alderson JD, Geiman CO, DeCicco LH, Moyle RG, Spellman GM, & Aguillon SM (2025). Strong selection maintains a narrow, stable tension zone between grosbeak species in the Great Plains. *Evolution*. 79(11), 2563-2574.  
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;26\. Gompert Z, **DeRaad DA**, & Buerkle CA (2024). A next generation of hierarchical Bayesian analyses of hybrid zones enables direct quantification of variation in introgression in R. *Ecology and Evolution*, 14(11), 1-20.  
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;25\. DeCicco LH, **DeRaad DA**, Holland P, Pikacha D, Gumo Tigulu I, Tako R, Boseto D, Sweet PR, & Moyle RG (2024). Phylogeography of the Island Leaf Warbler (Aves: *Phylloscopus poliocephalus*) in northern Melanesia reveals rapid secondary sympatry or ecological speciation on Kolombangara Island, Solomon Islands. *Bulletin of the Society of Systematic Biologists*, 3(2), 1-14.  
 <br/>
